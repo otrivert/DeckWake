@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>DeckWake</string>
+	<key>CFBundleIconFile</key>
+	<string>DeckWake.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.muse.deckwake.classic</string>
+	<key>CFBundleName</key>
+	<string>DeckWake</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4</string>
+	<key>CFBundleVersion</key>
+	<string>6</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>스팀덱에 시험용 게임패드로 연결하고 직접 선택한 기기에만 깨우기 입력을 보냅니다.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>스팀덱 절전 해제 시험을 위해 Bluetooth 게임패드로 동작합니다.</string>
+</dict>
+</plist>
